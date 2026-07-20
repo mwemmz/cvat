@@ -8006,13 +8006,13 @@ components:
       - webhook_type
     EventsEnum:
       enum:
-      - completed:calculate:quality
-      - completed:create:task
-      - completed:export:annotations
-      - completed:export:backup
-      - completed:export:dataset
-      - completed:merge:job
-      - completed:merge:task
+      - completed:requests[calculate:quality]
+      - completed:requests[create:task]
+      - completed:requests[export:annotations]
+      - completed:requests[export:backup]
+      - completed:requests[export:dataset]
+      - completed:requests[merge:job]
+      - completed:requests[merge:task]
       - create:comment
       - create:invitation
       - create:issue
@@ -8036,13 +8036,13 @@ components:
       - update:task
       type: string
       description: |-
-        * `completed:calculate:quality` - COMPLETED:CALCULATE:QUALITY
-        * `completed:create:task` - COMPLETED:CREATE:TASK
-        * `completed:export:annotations` - COMPLETED:EXPORT:ANNOTATIONS
-        * `completed:export:backup` - COMPLETED:EXPORT:BACKUP
-        * `completed:export:dataset` - COMPLETED:EXPORT:DATASET
-        * `completed:merge:job` - COMPLETED:MERGE:JOB
-        * `completed:merge:task` - COMPLETED:MERGE:TASK
+        * `completed:requests[calculate:quality]` - COMPLETED:REQUESTS[CALCULATE:QUALITY]
+        * `completed:requests[create:task]` - COMPLETED:REQUESTS[CREATE:TASK]
+        * `completed:requests[export:annotations]` - COMPLETED:REQUESTS[EXPORT:ANNOTATIONS]
+        * `completed:requests[export:backup]` - COMPLETED:REQUESTS[EXPORT:BACKUP]
+        * `completed:requests[export:dataset]` - COMPLETED:REQUESTS[EXPORT:DATASET]
+        * `completed:requests[merge:job]` - COMPLETED:REQUESTS[MERGE:JOB]
+        * `completed:requests[merge:task]` - COMPLETED:REQUESTS[MERGE:TASK]
         * `create:comment` - CREATE:COMMENT
         * `create:invitation` - CREATE:INVITATION
         * `create:issue` - CREATE:ISSUE
